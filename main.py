@@ -18,8 +18,9 @@ def main():
                 return
         screen.fill("black")
         ship.draw(screen)
+        ship.update(dt)
         pygame.display.flip()
         clock.tick(60) # waits 1/60th of a sec to continue loop
-        dt = clock.tick() / 1000 # returns time since last tick in ms
+        dt = clock.tick(60) / 1000 # returns time since last tick in ms
 if __name__ == "__main__":
     main()
